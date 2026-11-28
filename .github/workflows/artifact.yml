@@ -9,6 +9,8 @@ jobs:
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
+      with:
+        repository: 'DonMcQueen/github-actions-artifacts-hands-on'
 
     - name: Create a text file
       run: echo "Hello, world!" > hello.txt
